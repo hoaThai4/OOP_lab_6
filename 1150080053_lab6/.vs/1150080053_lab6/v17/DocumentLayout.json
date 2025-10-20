@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LTH\\Documents\\OOP_lab6_buoi8\\1150080053_lab6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8F494B-9258-4033-8001-F7A5F809BB36}|1150080053_lab6\\1150080053_lab6.csproj|c:\\users\\lth\\documents\\oop_lab6_buoi8\\1150080053_lab6\\1150080053_lab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8F494B-9258-4033-8001-F7A5F809BB36}|1150080053_lab6\\1150080053_lab6.csproj|solutionrelative:1150080053_lab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8F494B-9258-4033-8001-F7A5F809BB36}|1150080053_lab6\\1150080053_lab6.csproj|c:\\users\\lth\\documents\\oop_lab6_buoi8\\1150080053_lab6\\1150080053_lab6\\th4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3F8F494B-9258-4033-8001-F7A5F809BB36}|1150080053_lab6\\1150080053_lab6.csproj|solutionrelative:1150080053_lab6\\th4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F8F494B-9258-4033-8001-F7A5F809BB36}|1150080053_lab6\\1150080053_lab6.csproj|c:\\users\\lth\\documents\\oop_lab6_buoi8\\1150080053_lab6\\1150080053_lab6\\th4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F8F494B-9258-4033-8001-F7A5F809BB36}|1150080053_lab6\\1150080053_lab6.csproj|solutionrelative:1150080053_lab6\\th4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "th4.cs",
+              "DocumentMoniker": "C:\\Users\\LTH\\Documents\\OOP_lab6_buoi8\\1150080053_lab6\\1150080053_lab6\\th4.cs",
+              "RelativeDocumentMoniker": "1150080053_lab6\\th4.cs",
+              "ToolTip": "C:\\Users\\LTH\\Documents\\OOP_lab6_buoi8\\1150080053_lab6\\1150080053_lab6\\th4.cs",
+              "RelativeToolTip": "1150080053_lab6\\th4.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:11:58.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "th4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LTH\\Documents\\OOP_lab6_buoi8\\1150080053_lab6\\1150080053_lab6\\th4.cs",
+              "RelativeDocumentMoniker": "1150080053_lab6\\th4.cs",
+              "ToolTip": "C:\\Users\\LTH\\Documents\\OOP_lab6_buoi8\\1150080053_lab6\\1150080053_lab6\\th4.cs [Design]",
+              "RelativeToolTip": "1150080053_lab6\\th4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:10:32.566Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LTH\\Documents\\OOP_lab6_buoi8\\1150080053_lab6\\1150080053_lab6\\Program.cs",
+              "RelativeDocumentMoniker": "1150080053_lab6\\Program.cs",
+              "ToolTip": "C:\\Users\\LTH\\Documents\\OOP_lab6_buoi8\\1150080053_lab6\\1150080053_lab6\\Program.cs",
+              "RelativeToolTip": "1150080053_lab6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T08:33:44.269Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
